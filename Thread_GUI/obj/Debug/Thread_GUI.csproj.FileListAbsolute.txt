@@ -1,0 +1,10 @@
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\bin\Debug\Thread_GUI.exe.config
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\bin\Debug\Thread_GUI.exe
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\bin\Debug\Thread_GUI.pdb
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\obj\Debug\Thread_GUI.csprojResolveAssemblyReference.cache
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\obj\Debug\Thread_GUI.Form1.resources
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\obj\Debug\Thread_GUI.Properties.Resources.resources
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\obj\Debug\Thread_GUI.csproj.GenerateResource.Cache
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\obj\Debug\Thread_GUI.csproj.CoreCompileInputs.cache
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\obj\Debug\Thread_GUI.exe
+D:\Onedrive\GUI프로그래밍\Thread예제코드\Thread_GUI\Thread_GUI\obj\Debug\Thread_GUI.pdb
